@@ -1,7 +1,8 @@
 
 ## Understanding MCP Architecture
 
-The Model Context Protocol (MCP) is a standardized way for AI models to interact with external tools and data sources. Each MCP server in this project follows the JSON-RPC 2.0 specification and implements specific capabilities.**More info at**: [Model Context Protocol (MCP)](https://github.com/modelcontextprotocol)
+The Model Context Protocol (MCP) is a standardized way for AI models to interact with external tools and data sources. Each MCP server in this project follows the JSON-RPC 2.0 specification and implements specific capabilities. 
+More info at: [Model Context Protocol (MCP)](https://github.com/modelcontextprotocol)
 
 ## Core MCP Components
 
