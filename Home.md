@@ -1,4 +1,3 @@
-
 # Contributing to IoWarp MCPs
 
 Thank you for your interest in contributing to the IoWarp MCPs project! This document provides guidelines for contributing new MCP servers and improvements to existing ones.
@@ -130,14 +129,9 @@ For detailed implementation guidance, see these focused guides:
 
 - [MCP Architecture](mcp-architecture.md) - Understanding MCP protocol and components
 - [Implementation Best Practices](implementation-best-practices.md) - Server patterns and error handling
-- [Scientific Computing](scientific-computing.md) - Data handling and performance optimization
 - [Testing Guidelines](testing-guidelines.md) - Unit and integration testing strategies
 - [Documentation Standards](documentation-standards.md) - README requirements and code documentation
-- [Security Considerations](security-considerations.md) - Input validation and resource limits
-- [Performance Guidelines](performance-guidelines.md) - Async operations and memory management
-- [Deployment Considerations](deployment-considerations.md) - Environment variables and Docker support
-- [Monitoring and Logging](monitoring-logging.md) - Debugging and observability
-- [Contributing Workflow](https://github.com/iowarp/iowarp-mcps/wiki/contribution%E2%80%90workflow) - Issue creation and development process
+- [Contributing Workflow](contributing-workflow.md) - Issue creation and development process
 
 ## License
 
