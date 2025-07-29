@@ -24,38 +24,6 @@ Pre-defined prompt templates for common tasks:
 - Parameterized templates
 - Context-aware suggestions
 
-## Protocol Structure
-
-### Server Initialization
-```python
-# Standard MCP server setup
-app = Server("server-name")
-
-@app.list_tools()
-async def handle_list_tools() -> list[Tool]:
-    return [
-        Tool(
-            name="tool_name",
-            description="Tool description",
-            inputSchema={
-                "type": "object",
-                "properties": {
-                    "param": {"type": "string"}
-                }
-            }
-        )
-    ]
-```
-
-### Tool Implementation
-```python
-@app.call_tool()
-async def handle_call_tool(name: str, arguments: dict) -> list[TextContent]:
-    if name == "tool_name":
-        result = process_data(arguments["param"])
-        return [TextContent(type="text", text=result)]
-```
-
 ## Communication Flow
 
 1. **Client Request**: AI model requests available tools
