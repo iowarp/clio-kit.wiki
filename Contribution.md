@@ -127,11 +127,11 @@ For questions or help with contributions:
 
 For detailed implementation guidance, see these focused guides:
 
-- [MCP Architecture](https://github.com/iowarp/iowarp-mcps/wiki/MCP-Architecture) - Understanding MCP protocol and components
-- [Implementation Best Practices](https://github.com/iowarp/iowarp-mcps/wiki/Implementation-Best-Practices) - Server patterns and error handling
-- [Testing Guidelines](https://github.com/iowarp/iowarp-mcps/wiki/Testing-Guidelines) - Unit and integration testing strategies
-- [Documentation Standards](https://github.com/iowarp/iowarp-mcps/wiki/Documentation-Standards) - README requirements and code documentation
-- [Contributing Workflow](https://github.com/iowarp/iowarp-mcps/wiki/contribution%E2%80%90workflow) - Issue creation and development process
+- [MCP Architecture](https://github.com/iowarp/iowarp-mcps/wiki/Contribution1%E2%80%90MCP-Architecture) - Understanding MCP protocol and components
+- [Implementation Best Practices](https://github.com/iowarp/iowarp-mcps/wiki/Contribution2%E2%80%90Implementation-Best-Practice) - Server patterns and error handling
+- [Testing Guidelines](https://github.com/iowarp/iowarp-mcps/wiki/Contribution3%E2%80%90Testing-Guidelines) - Unit and integration testing strategies
+- [Documentation Standards](https://github.com/iowarp/iowarp-mcps/wiki/Contribution4%E2%80%90Documentation-Standards) - README requirements and code documentation
+- [Contributing Workflow](https://github.com/iowarp/iowarp-mcps/wiki/Contribution5%E2%80%90Contributing-Workflow) - Issue creation and development process
 
 ## License
 
