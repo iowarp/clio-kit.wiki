@@ -137,7 +137,7 @@ For detailed implementation guidance, see these focused guides:
 - [Performance Guidelines](performance-guidelines.md) - Async operations and memory management
 - [Deployment Considerations](deployment-considerations.md) - Environment variables and Docker support
 - [Monitoring and Logging](monitoring-logging.md) - Debugging and observability
-- [Contributing Workflow](https://github.com/iowarp/iowarp-mcps.wiki.git) - Issue creation and development process
+- [Contributing Workflow](https://github.com/iowarp/iowarp-mcps/wiki/contribution%E2%80%90workflow) - Issue creation and development process
 
 ## License
 
