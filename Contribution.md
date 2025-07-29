@@ -103,7 +103,7 @@ mcps/YourNewServer/
 2. Create a feature branch (`git checkout -b feature/your-new-mcp`)
 3. Make your changes
 4. Test thoroughly
-5. Commit your changes (`git commit -am 'Add YourNewServer MCP'`)
+5. Commit your changes (`git commit -m 'Add YourNewServer MCP'`)
 6. Push to the branch (`git push origin feature/your-new-mcp`)
 7. Create a Pull Request
 
