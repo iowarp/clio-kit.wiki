@@ -1,4 +1,3 @@
-# MCP Architecture
 
 ## Understanding MCP Architecture
 
