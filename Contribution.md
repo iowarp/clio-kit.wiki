@@ -127,11 +127,11 @@ For questions or help with contributions:
 
 For detailed implementation guidance, see these focused guides:
 
-- [MCP Architecture](mcp-architecture.md) - Understanding MCP protocol and components
-- [Implementation Best Practices](implementation-best-practices.md) - Server patterns and error handling
-- [Testing Guidelines](testing-guidelines.md) - Unit and integration testing strategies
-- [Documentation Standards](documentation-standards.md) - README requirements and code documentation
-- [Contributing Workflow](contributing-workflow.md) - Issue creation and development process
+- [MCP Architecture](https://github.com/iowarp/iowarp-mcps/wiki/MCP-Architecture) - Understanding MCP protocol and components
+- [Implementation Best Practices](https://github.com/iowarp/iowarp-mcps/wiki/Implementation-Best-Practices) - Server patterns and error handling
+- [Testing Guidelines](https://github.com/iowarp/iowarp-mcps/wiki/Testing-Guidelines) - Unit and integration testing strategies
+- [Documentation Standards](https://github.com/iowarp/iowarp-mcps/wiki/Documentation-Standards) - README requirements and code documentation
+- [Contributing Workflow](https://github.com/iowarp/iowarp-mcps/wiki/contribution%E2%80%90workflow) - Issue creation and development process
 
 ## License
 
